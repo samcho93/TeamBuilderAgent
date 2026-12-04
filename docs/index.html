@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TeamBuilderAgent — 1인 창업자를 위한 AI 팀</title>
+  <meta name="description" content="AI 팀장과 팀원을 구성하고, 잡을 분석·배분·실행하며 노드 그래프로 진행을 확인하는 1인 개발자용 팀 빌더 에이전트." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧩</text></svg>" />
+  <style>
+    :root { --bg:#0b1020; --panel:#151d3b; --line:#27325f; --text:#e6e9f5; --muted:#8f9bc7; --p:#7c5cff; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:'Pretendard','Malgun Gothic',system-ui,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { max-width:1040px; margin:0 auto; padding:0 24px; }
+    header { padding:80px 0 50px; background:radial-gradient(circle at 15% 10%,#3b2a8c 0,transparent 45%),radial-gradient(circle at 85% 0,#0e4c6b 0,transparent 40%); }
+    h1 { font-size:44px; margin:0 0 12px; line-height:1.2; }
+    h1 span { background:linear-gradient(90deg,#a78bfa,#38bdf8); -webkit-background-clip:text; color:transparent; }
+    .lead { font-size:18px; color:#c3cbef; max-width:720px; }
+    .cta { display:flex; gap:12px; margin-top:26px; flex-wrap:wrap; }
+    .btn { padding:12px 22px; border-radius:12px; text-decoration:none; font-weight:600; border:1px solid var(--line); color:var(--text); background:var(--panel); }
+    .btn.p { background:linear-gradient(135deg,var(--p),#5b8cff); border:0; color:#fff; }
+    section { padding:44px 0; border-top:1px solid var(--line); }
+    h2 { font-size:26px; margin:0 0 20px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:14px; }
+    .card { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:18px; }
+    .card b { display:block; margin-bottom:6px; font-size:16px; }
+    .card p { margin:0; color:var(--muted); font-size:14px; }
+    .flow { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+    .flow span { background:var(--panel); border:1px solid var(--line); padding:8px 14px; border-radius:99px; }
+    .flow i { color:var(--muted); font-style:normal; }
+    pre { background:#0d1330; border:1px solid var(--line); border-radius:12px; padding:16px; overflow:auto; font-size:14px; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    td, th { border-bottom:1px solid var(--line); padding:9px 8px; text-align:left; }
+    th { color:var(--muted); font-weight:600; }
+    code { font-family:Consolas,monospace; color:#c4b5fd; }
+    footer { padding:30px 0 50px; color:var(--muted); font-size:13px; border-top:1px solid var(--line); }
+  </style>
+</head>
+<body>
+  <header><div class="wrap">
+    <div style="font-size:48px">🧩</div>
+    <h1>혼자서도 <span>팀처럼</span> 일하세요</h1>
+    <p class="lead">TeamBuilderAgent는 1인 개발자·1인 창업자를 위한 AI 팀 빌더입니다. 팀 유형을 고르면 AI가 팀장과 팀원 페르소나를 만들고,
+      잡을 맡기면 팀장이 분석해 필요한 팀원에게만 업무를 나눠 줍니다. 진행 상황은 노드 그래프로 실시간 확인할 수 있습니다.</p>
+    <div class="cta">
+      <a class="btn p" href="https://github.com/samcho93/TeamBuilderAgent/releases/latest">⬇ 최신 버전 다운로드</a>
+      <a class="btn" href="https://github.com/samcho93/TeamBuilderAgent">GitHub에서 보기</a>
+    </div>
+  </div></header>
+
+  <section><div class="wrap">
+    <h2>작업 흐름</h2>
+    <div class="flow"><span>팀 유형 선택</span><i>→</i><span>AI 팀 구성</span><i>→</i><span>잡 등록</span><i>→</i><span>① 팀장 분석</span><i>→</i><span>② 업무 배치</span><i>→</i><span>③ 업무 개시</span><i>→</i><span>작업공간 저장</span><i>→</i><span>✏ 잡 수정</span><i>→</i><span>📦 팀 내보내기</span></div>
+  </div></section>
+
+  <section><div class="wrap">
+    <h2>기능</h2>
+    <div class="grid">
+      <div class="card"><b>👥 AI 팀 구성</b><p>소프트웨어·하드웨어·쇼핑몰·콘텐츠·사업기획·게임·자격증 학습 사이트·광고시안·Melsec PLC·자동화장비 3D 시뮬레이터 또는 직접 정의. 팀원 페르소나는 자유롭게 편집합니다.</p></div>
+      <div class="card"><b>🧭 팀장의 분석과 배분</b><p>잡을 작업으로 나누고 선후관계와 담당자를 정합니다. 필요 없는 팀원은 이유와 함께 미배정합니다.</p></div>
+      <div class="card"><b>🕸 노드 기반 시각화</b><p>드래그로 노드를 배치하고 연결합니다. 진행률과 데이터 흐름이 실시간으로 보입니다.</p></div>
+      <div class="card"><b>⚖ 동시 잡 조율</b><p>여러 잡을 동시에 진행해도 팀장이 팀원별 작업량과 우선순위로 대기열을 조율합니다.</p></div>
+      <div class="card"><b>🗂 작업공간</b><p>코드·문서·데이터·디자인·보고서로 분류 저장되고 다음 잡에서 참조할 수 있습니다.</p></div>
+      <div class="card"><b>📁 잡 입력 자료</b><p>잡마다 전용 폴더가 생깁니다. 기획서·데이터·이미지를 넣어 두면 팀장과 팀원이 작업할 때 참고합니다.</p></div>
+      <div class="card"><b>▶ 작업공간에서 실행</b><p>팀이 만든 웹 페이지를 격리된 환경에서 바로 실행하고, 기기 폭 전환과 콘솔로 동작을 확인합니다.</p></div>
+      <div class="card"><b>🤝 팀 협업</b><p>여러 팀을 골라 협업 방식을 간단히 적으면 AI가 팀별 역할과 잡, 산출물 인계를 구성합니다. 예: 자격증 학습 사이트 개발팀 + 소프트웨어 개발팀으로 자격증 강좌 사이트 구축.</p></div>
+      <div class="card"><b>💬 결과 피드백 → AI 반영</b><p>작업마다 👍/👎와 의견을 남기면 AI에게 전달할 프롬프트가 만들어지고, 팀장이 필요한 팀원에게만 수정을 맡깁니다. 저장한 피드백은 팀 지침이 되어 다음 잡에도 반영됩니다.</p></div>
+      <div class="card"><b>📈 토큰 분석·통계</b><p>작업별 토큰·비용·효율 점수와 팀 전체 사용량 통계(잡·팀원·등급·일별)로 낭비를 찾아냅니다.</p></div>
+      <div class="card"><b>💸 토큰 절약 모델 선택</b><p>팀장이 작업 난이도에 따라 경량/표준/고급 모델을 고릅니다. 최고 모델을 무조건 쓰지 않습니다.</p></div>
+      <div class="card"><b>📦 팀 내보내기</b><p>실행 파일(exe)과 <code>start.bat</code>이 포함된 독립 실행형 팀 에이전트를 만들어 다른 PC나 다른 사람이 운영할 수 있습니다.</p></div>
+      <div class="card"><b>🔌 다양한 AI 연결</b><p>Claude CLI, Claude API, Gemini API, OpenAI API와 키 없이 체험하는 시뮬레이션 모드를 지원합니다.</p></div>
+    </div>
+  </div></section>
+
+  <section><div class="wrap">
+    <h2>설치 및 실행</h2>
+    <p><a href="https://github.com/samcho93/TeamBuilderAgent/releases/latest" style="color:#a78bfa">최신 릴리스</a>에서 <code>TeamBuilderAgent-&lt;버전&gt;.exe</code>를 받아 더블클릭하세요. 설치 과정도, Node.js도 필요 없는 Windows 포터블 실행 파일입니다.</p>
+    <p>서명되지 않은 실행 파일이라 처음 실행할 때 SmartScreen 경고가 나오면 <b>추가 정보 → 실행</b>을 누르세요. 데이터와 설정은 <code>%APPDATA%\TeamBuilderAgent</code>에 저장되어 새 버전으로 바꿔도 유지됩니다.</p>
+  </div></section>
+
+  <section><div class="wrap">
+    <h2>모델 등급</h2>
+    <table>
+      <tr><th>등급</th><th>용도</th><th>Claude</th><th>Gemini</th><th>OpenAI</th></tr>
+      <tr><td>경량</td><td>체크리스트, 짧은 문서, 요약</td><td><code>claude-haiku-5-5</code></td><td><code>gemini-2.5-flash-lite</code></td><td><code>gpt-5-mini</code></td></tr>
+      <tr><td>표준</td><td>일반 구현, 설계 문서, 테스트</td><td><code>claude-sonnet-5-5</code></td><td><code>gemini-2.5-flash</code></td><td><code>gpt-5</code></td></tr>
+      <tr><td>고급</td><td>복잡한 아키텍처, 핵심 통합</td><td><code>claude-opus-5-5</code></td><td><code>gemini-2.5-pro</code></td><td><code>gpt-5</code></td></tr>
+    </table>
+    <p style="color:var(--muted);font-size:14px">등급별 모델은 설정에서 바꿀 수 있습니다. Fable 계열 모델은 사용하지 않습니다.</p>
+  </div></section>
+
+  <footer><div class="wrap">TeamBuilderAgent · MIT License · 로컬에서 실행되는 웹 앱입니다. 데이터와 API 키는 내 PC에만 저장됩니다.</div></footer>
+</body>
+</html>
